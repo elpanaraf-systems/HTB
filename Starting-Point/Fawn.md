@@ -8,7 +8,6 @@
 ## 1. Enumeración (Reconocimiento)
 Inicié escaneando la IP del objetivo para identificar servicios activos.
 
-```bash
 # Escaneo de puertos y detección de versiones
 nmap -sV 10.129.110.137
 
